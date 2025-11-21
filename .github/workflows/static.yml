@@ -1,0 +1,264 @@
+# Simple workflow for deploying static content to GitHub Pages
+name: Deploy static content to Pages
+
+on:
+  # Runs on pushes targeting the default branch
+  push:
+    branches: ["main"]
+
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+# Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Allow only one concurrent deployment, skipping runs queued between the run in-progress and latest queued.
+# However, do NOT cancel in-progress runs as we want to allow these production deployments to complete.
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  # Single deploy job since we're just deploying
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          # Upload entire repository
+          path: '.'
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TOM AND JERRY ACADEMY - Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>TOM AND JERRY ACADEMY</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact<0727913717><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TOM AND JERRY ACADEMY - Home</title>
+  <link rel="tomandjerry.com" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>🌟 TOM AND JERRY ACADEMY 🌟</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Our motto:</h2>
+    <p>Modeling excellence 🎉</p>
+  </section>
+
+  <section class="content">
+    <h2>Our Mission</h2>
+    <p>
+      We believe children learn best when they're happy! Our school creates a safe
+      and joyful place where students grow academically and socially.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 TOM AND JERRY ACADEMY</p>
+  </footer>
+</body>
+</html>
+Contact 0727913717/0722830060</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to Our School</h2>
+    <p>Where learning, creativity, and growth come together.</p>
+  </section>
+
+  <section class="content">
+    <h2>Our Mission</h2>
+    <p>
+      We strive to provide quality education while promoting critical thinking,
+      curiosity, and community values.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 TOM AND JERRY ACADEMY</p>
+  </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - TOM AND JERRY ACADEMY</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="header">
+    <h1>🌟 TOM AND JERRY ACADEMY 🌟</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="content">
+    <h2>Contact Us</h2>
+    <p>If you have any questions, feel free to reach us:</p>
+
+    <p><strong>Phone:</strong> 0727913717 / 0722830060</p>
+    <p><strong>Email:</strong> olemichira@gmail.com</p>
+    <p><strong>Location:</strong> (Githunguri corner B)</p>
+
+    <h3>Send Us a Message</h3>
+    <form>
+      <label>Your Name:</label><br />
+      <input type="text" required /><br /><br />
+
+      <label>Your Email:</><br />
+      <input type="email" olemichira@gmail.com /><br /><br />
+
+      <label>Whatsapp us:</+254727913717><br />
+      <textarea required></textarea><br /><br />
+
+      <button type="submit">submit</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 TOM AND JERRY ACADEMY</p>
+  </footer>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About – Tom and Jerry Academy</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f7f7f7;
+            color: #333;
+        }
+        header {
+            background: #283593;
+            padding: 20px;
+            color: white;
+            text-align: center;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #283593;
+        }
+        p {
+            line-height: 1.7;
+        }
+        .mission-box {
+            background: #e8eaf6;
+            padding: 20px;
+            border-left: 5px solid #3949ab;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #283593;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Tom and Jerry Academy</h1>
+    <p>Where Curiosity Meets Creativity</p>
+</header>
+
+<div class="container">
+    <h2>About Us</h2>
+    <p>
+        Welcome to <strong>Tom and Jerry Academy</strong>, a fun and innovative learning space inspired by the spirit of 
+        curiosity, problem-solving, and creativity. Here, we believe learning should be energetic, playful, and full 
+        of discovery—just like the adventures of the classic duo Tom and Jerry.
+    </p>
+
+    <p>
+        Our mission is to make education engaging and accessible for learners of all ages. Whether you're developing 
+        new skills, exploring your passions, or seeking guidance on your learning journey, Tom and Jerry Academy is 
+        here to support you every step of the way.
+    </p>
+
+    <div class="mission-box">
+        <h2>Our Mission</h2>
+        <p>
+            To inspire students through interactive learning, creative challenges, and a supportive educational 
+            environment that encourages growth and confidence.
+        </p>
+    </div>
+
+    <h2>What We Offer</h2>
+    <ul>
+        <li>Interactive lessons and learning resources</li>
+        <li>Creative problem-solving activities</li>
+        <li>Beginner-friendly explanations and tutorials</li>
+        <li>A welcoming community of learners and educators</li>
+    </ul>
+
+    <p>
+        At Tom and Jerry Academy, we believe education should feel like an adventure—not a chore. 
+        Join us and start learning in a whole new way!
+    </p>
+</div>
+
+<footer>
+    © 2025 Tom and Jerry Academy – All Rights Reserved
+</footer>
+
+</body>
+</html>
+
+
+        
